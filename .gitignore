@@ -1,0 +1,89 @@
+# ========================================
+# LARAVEL & PHP
+# ========================================
+/vendor/
+/storage/*.key
+/storage/pail/
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+/.phpunit.cache/
+Homestead.json
+Homestead.yaml
+auth.json
+composer.phar
+
+# ========================================
+# NODE & FRONTEND
+# ========================================
+/node_modules/
+/public/build/
+/public/hot
+/public/storage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+package-lock.json
+yarn.lock
+
+# ========================================
+# EDITOR & IDE
+# ========================================
+/.fleet/
+/.idea/
+/.nova/
+/.vscode/
+/.zed/
+*.swp
+*.swo
+*~
+.phpintel/
+.phpcs/
+.vscode/
+
+# ========================================
+# DATABASE & CACHE
+# ========================================
+*.sqlite
+*.sqlite3
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+storage/logs/*
+storage/debugbar/*
+bootstrap/cache/*
+
+# ========================================
+# DOCKER
+# ========================================
+.dockerenv
+.dockerinit
+docker-compose.override.yml
+
+# ========================================
+# VAGRANT
+# ========================================
+.vagrant/
+
+# ========================================
+# OS & SYSTEM FILES
+# ========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ========================================
+# MISC
+# ========================================
+*.log
+.scrutinizer.yml
+.styleci.yml
